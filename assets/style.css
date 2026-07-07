@@ -1,0 +1,13 @@
+/* Remove default body margin so the chart fills the viewport */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+#chart {
+  height: 100vh;
+}
+.main-svg{
+    background-color: transparent !important;
+}
